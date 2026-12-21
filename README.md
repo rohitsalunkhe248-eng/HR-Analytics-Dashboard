@@ -3,7 +3,8 @@
 An end-to-end **HR Attrition Analysis** project using **Python, SQL and Power BI**.
 The project cleans and explores employee data, answers business questions with SQL, and presents the findings in an interactive Power BI dashboard.
 
-![HR Analytics Dashboard](images/dashboard_preview.png)
+![HR Analytics Dashboard](images/<img width="997" height="617" alt="image" src="https://github.com/user-attachments/assets/a14f097a-aa84-4dd6-bfa8-c0409d06bf80" />
+)
 
 ---
 
