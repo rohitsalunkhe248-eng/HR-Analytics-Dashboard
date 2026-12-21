@@ -77,7 +77,7 @@ HR-Analytics-Dashboard/
 - Attrition by gender, marital status and department
 - Department ranking by average salary (window function `DENSE_RANK`)
 
-See [sql/hr_analytics_queries.sql](sql/hr_analytics_queries.sql).
+See [hr_analytics_queries.sql](hr_analytics_queries.sql).
 
 ## ▶️ How to Run
 
