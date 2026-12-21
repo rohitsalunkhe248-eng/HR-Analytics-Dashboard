@@ -1,0 +1,14 @@
+create database HR_Analytis;
+use HR_Analytis;
+select * from cleanedemployees;
+rename table cleanedemployees to employees;
+select * from employees;
+select count(*) from employees;
+select max(Salary) as highest_salary, min(Salary) as lowest_salary from employees;
+select count(*) as Overtime_Employees from employees where Overtime ="Yes" ;
+select Job_Role, count(*) as Total_Employees from employees group by Job_Role order by Total_Employees desc;
+select Gender, count(*) as Total_Employees, sum(case when Attrition = 'Yes' then 1 else 0 end) AS Attrition_Count from employees group by Gender;
+select marital_status,count(*) from employees where attrition="Yes" group by marital_status;
+select Department,COUNT(*) as Total_Employees from employees group by Department;
+select Department,COUNT(*) as Attrition_Count from employees where Attrition = 'Yes' group by Department order by Attrition_Count desc;
+select Department, avg(Salary) as Average_Salary, dense_rank() over (order by avg(Salary) desc) AS Department_Rank from employees group by Department;
